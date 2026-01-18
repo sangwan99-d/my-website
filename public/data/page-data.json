@@ -1,0 +1,104 @@
+{
+  "contactBar": {
+    "contactItems": [
+      {
+        "type": "email",
+        "label": "sahilsangwan20011@gmail.com",
+        "icon": "/images/icon/mail-icon.svg",
+        "link": "mailto:sahilsangwan20011@gmail.com"
+      },
+      {
+        "type": "phone",
+        "label": "(+91) 8708289025",
+        "icon": "/images/icon/call-icon.svg",
+        "link": "tel:+918708289025"
+      },
+      {
+        "type": "website",
+        "label": "Gurugram, India",
+        "icon": "/images/icon/web-icon.svg",
+        "link": "#"
+      }
+    ],
+    "socialItems": [
+      {
+        "platform": "linkedin",
+        "icon": "/images/icon/linkedin-icon.svg",
+        "link": "https://linkedin.com"
+      },
+      {
+        "platform": "github",
+        "icon": "/images/icon/github-icon.svg",
+        "link": "https://github.com"
+      }
+    ]
+  },
+  "educationData": {
+    "education": [
+      {
+        "title": "Master of Computer Applications (MCA) - Ongoing",
+        "description": "West Bengal University of Technology (MAKAUT). Pursuing advanced education in computer science with focus on software architecture and system design."
+      },
+      {
+        "title": "Bachelor of Computer Applications (BCA) - 2024",
+        "description": "Maharishi Dayanand University (MDU), Rohtak. Completed undergraduate degree with strong foundation in computer programming and software development."
+      }
+    ],
+    "skills": [
+      {
+        "name": "Java",
+        "icon": "/images/home/education-skill/java-icon.png",
+        "rating": 5
+      },
+      {
+        "name": "Spring Boot",
+        "icon": "/images/home/education-skill/springboot-icon.png",
+        "rating": 5
+      },
+      {
+        "name": "Python",
+        "icon": "/images/home/education-skill/python-icon.png",
+        "rating": 4
+      },
+      {
+        "name": "React",
+        "icon": "/images/home/education-skill/react-icon.png",
+        "rating": 4
+      },
+      {
+        "name": "Flutter",
+        "icon": "/images/home/education-skill/flutter-icon.png",
+        "rating": 4
+      },
+      {
+        "name": "AWS",
+        "icon": "/images/home/education-skill/aws-icon.png",
+        "rating": 4
+      }
+    ]
+  },
+  "contactLinks": {
+    "socialLinks": [
+      {
+        "title": "LinkedIn",
+        "href": "https://linkedin.com"
+      },
+      {
+        "title": "GitHub",
+        "href": "https://github.com"
+      }
+    ],
+    "contactInfo": [
+      {
+        "type": "email",
+        "label": "sahilsangwan20011@gmail.com",
+        "link": "mailto:sahilsangwan20011@gmail.com"
+      },
+      {
+        "type": "phone",
+        "label": "(+91) 8708289025",
+        "link": "tel:+918708289025"
+      }
+    ]
+  }
+}

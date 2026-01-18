@@ -1,0 +1,25 @@
+{
+  "workData": [
+    {
+      "image": "/images/work/work-img-1.png",
+      "title": "Trading System Backend",
+      "client": "Elite code works services",
+      "slug": "trading-system-backend",
+      "description": "Complex mission-critical trading system backend using Java Spring Boot with AWS and Docker for scalable infrastructure"
+    },
+    {
+      "image": "/images/work/work-img-2.png",
+      "title": "NexaDesk",
+      "client": "Elite code works services",
+      "slug": "nexadesk",
+      "description": "Advanced productivity suite for managing professional work in one place with high-level integration engine for third-party tools and APIs"
+    },
+    {
+      "image": "/images/work/work-img-3.png",
+      "title": "School Management Application",
+      "client": "Elite code works services",
+      "slug": "school-management-application",
+      "description": "Comprehensive digital platform to streamline school operations including student records, administrative workflows with focus on security"
+    }
+  ]
+}
